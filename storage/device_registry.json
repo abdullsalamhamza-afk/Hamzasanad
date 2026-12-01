@@ -1,0 +1,19 @@
+
+{
+    "devices": [
+        {
+            "device_id": "f781e4c2-48b3-4b21-a964-c7adc0b2bbec",
+            "device_name": "Windows Laptop",
+            "device_type": "windows",
+            "last_seen": "2026-11-18T07:05:16.651309+00:00",
+            "status": "active"
+        },
+        {
+            "device_id": "android-test-device-001",
+            "device_name": "Android Test Device",
+            "device_type": "android",
+            "last_seen": "2026-11-21T00:00:00+00:00",
+            "status": "active"
+        }
+    ]
+}

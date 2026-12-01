@@ -1,0 +1,234 @@
+{
+    "items": [
+        {
+            "sync_id": "72b73ddd-10b2-4167-9a0e-6d8231fda220",
+            "category": "analysis",
+            "record_id": "test-001",
+            "data": {
+                "symbol": "XAUUSD",
+                "timeframe": "M15",
+                "signal": "NO_SIGNAL"
+            },
+            "created_at": "2026-11-18T07:12:07.472640+00:00",
+            "status": "pending"
+        },
+        {
+            "sync_id": "4aa895cb-c0a7-44da-8b8a-fe052755aecc",
+            "category": "analysis",
+            "record_id": "test-001",
+            "data": {
+                "symbol": "XAUUSD",
+                "timeframe": "M15",
+                "signal": "NO_SIGNAL"
+            },
+            "created_at": "2026-11-18T07:12:29.539992+00:00",
+            "status": "pending"
+        },
+        {
+            "sync_id": "ace1f534-5685-41f7-bf3f-737f33c6e7e0",
+            "category": "analysis",
+            "record_id": "duplicate-test-001",
+            "data": {
+                "symbol": "XAUUSD",
+                "timeframe": "M15",
+                "signal": "NO_SIGNAL"
+            },
+            "created_at": "2026-11-21T21:41:18.379051+00:00",
+            "status": "pending"
+        },
+        {
+            "sync_id": "aef5e011-8633-4ec0-b803-45264ca5c626",
+            "category": "analysis",
+            "record_id": "status-test-001",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-21T21:45:43.656938+00:00",
+            "status": "sent"
+        },
+        {
+            "sync_id": "4a3a81d5-00d3-470d-a5bc-4199bf89f433",
+            "category": "analysis",
+            "record_id": "failed-test-001",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-21T22:10:31.993012+00:00",
+            "status": "failed"
+        },
+        {
+            "sync_id": "6cf89147-f7ee-44dd-b44c-a68dcc39d819",
+            "category": "analysis",
+            "record_id": "filter-pending-001",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-21T22:13:46.888659+00:00",
+            "status": "pending"
+        },
+        {
+            "sync_id": "67a81384-ba17-4a07-8167-877160b23bac",
+            "category": "analysis",
+            "record_id": "filter-sent-001",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-21T22:13:46.889503+00:00",
+            "status": "sent"
+        },
+        {
+            "sync_id": "407d6e83-037c-4fcd-ba08-f218ab3b721e",
+            "category": "analysis",
+            "record_id": "filter-failed-001",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-21T22:13:46.890498+00:00",
+            "status": "failed"
+        },
+        {
+            "sync_id": "49c2c296-26b2-4173-8a50-d3f1d933ab1b",
+            "category": "analysis",
+            "record_id": "attempt-test-001",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-21T22:27:22.277342+00:00",
+            "status": "pending",
+            "attempt_count": 0,
+            "last_attempt_at": null,
+            "last_error": null
+        },
+        {
+            "sync_id": "6c4bd973-4ee7-40fa-ab62-a131dca627f6",
+            "category": "analysis",
+            "record_id": "attempt-counter-test-001",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-21T23:17:12.430911+00:00",
+            "status": "pending",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-11-21T23:17:12.432857+00:00",
+            "last_error": "Connection refused"
+        },
+        {
+            "sync_id": "c968dd96-10ca-475c-ac03-44ec2135ecbe",
+            "category": "analysis",
+            "record_id": "empty-error-test-001",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-22T07:23:45.571372+00:00",
+            "status": "pending",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-11-22T07:23:45.573027+00:00",
+            "last_error": ""
+        },
+        {
+            "sync_id": "214f3b81-a4d7-4177-86ca-e6c8e0f45e7e",
+            "category": "analysis",
+            "record_id": "empty-error-test-002",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-22T07:26:26.768430+00:00",
+            "status": "pending",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-11-22T07:26:26.769384+00:00",
+            "last_error": null
+        },
+        {
+            "sync_id": "d8b2206d-0651-43a8-907b-d41e904a781a",
+            "category": "analysis",
+            "record_id": "error-preservation-test-001",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-22T07:27:18.707749+00:00",
+            "status": "pending",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-11-22T07:27:18.712020+00:00",
+            "last_error": null
+        },
+        {
+            "sync_id": "6811e98d-a67a-48a9-8f7e-070cee3d0ca1",
+            "category": "analysis",
+            "record_id": "full-sync-test-001",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-22T07:29:17.265051+00:00",
+            "status": "failed",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-11-22T07:29:17.270205+00:00",
+            "last_error": "Connection refused"
+        },
+        {
+            "sync_id": "c4b5429f-2b45-492b-897b-2705139d5b98",
+            "category": "analysis",
+            "record_id": "atomic-write-test-001",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-22T07:40:46.845957+00:00",
+            "status": "pending",
+            "attempt_count": 0,
+            "last_attempt_at": null,
+            "last_error": null
+        },
+        {
+            "sync_id": "9881d12f-822f-4ce9-a67a-2b8aab841628",
+            "category": "analysis",
+            "record_id": "atomic-status-test-001",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-22T07:43:23.307182+00:00",
+            "status": "sent",
+            "attempt_count": 0,
+            "last_attempt_at": null,
+            "last_error": null
+        },
+        {
+            "sync_id": "bad2867a-51e9-4a2e-9ee5-8f722d26947b",
+            "category": "analysis",
+            "record_id": "atomic-attempt-test-001",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-22T07:51:00.972077+00:00",
+            "status": "pending",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-11-22T07:51:00.981736+00:00",
+            "last_error": "Connection timeout"
+        },
+        {
+            "sync_id": "0e7f5906-2d2a-4e08-ba91-bf53a61a5794",
+            "category": "analysis",
+            "record_id": "temp-file-test-001",
+            "data": {
+                "symbol": "XAUUSD"
+            },
+            "created_at": "2026-11-22T07:51:35.342853+00:00",
+            "status": "pending",
+            "attempt_count": 0,
+            "last_attempt_at": null,
+            "last_error": null
+        },
+        {
+            "sync_id": "56c25033-de5b-434a-8517-3fa55f9d5ba9",
+            "category": "analysis",
+            "record_id": "reload-test-001",
+            "data": {
+                "symbol": "XAUUSD",
+                "timeframe": "M15"
+            },
+            "created_at": "2026-11-22T07:52:19.246310+00:00",
+            "status": "pending",
+            "attempt_count": 0,
+            "last_attempt_at": null,
+            "last_error": null
+        }
+    ]
+}
